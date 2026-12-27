@@ -75,7 +75,6 @@
               "ViewState": "AgIAAAIAAAAAAAAAAAAxwBAAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T11:58:34.406Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -89,7 +88,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T04:18:33.435Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -103,7 +101,6 @@
               "ViewState": "AgIAAAcAAAAAAAAAAAAQwBEAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T15:33:54.977Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -117,7 +114,6 @@
               "ViewState": "AgIAAAoAAAAAAAAAAAAkwBIAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T09:34:43.056Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -141,7 +137,7 @@
               "RelativeDocumentMoniker": "LmsLinq\\Program.cs",
               "ToolTip": "E:\\Backend(.NET)\\Assignments\\Assignment 16 LINQ2 and Dapper\\JoPlusPlus-LINQ2-and-dapper\\LmsLinq\\Program.cs",
               "RelativeToolTip": "LmsLinq\\Program.cs",
-              "ViewState": "AgIAAMECAAAAAAAAAAAewNQCAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAK8CAAAAAAAAAAAgwM8CAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T09:15:18.176Z",
               "EditorCaption": "",
